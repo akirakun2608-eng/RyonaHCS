@@ -1,0 +1,111 @@
+{
+  "profile": {
+    "name": "RyonaHCS",
+    "headline": "Where Imagination Meets Technology.",
+    "subtitle": "AI Creator · Indie Game Developer · Digital Storyteller",
+    "intro": "I like making weird stuff and messing around with AI just to see what happens.",
+    "avatar": "",
+    "email": "ryonahcs@gmail.com",
+    "social": {
+      "youtube": "https://www.youtube.com/@ryonahcs",
+      "x": "https://x.com/royaltea2608",
+      "discord": "ryonahcs2608"
+    }
+  },
+  "projects": [
+    {
+      "id": "phoenix-eye",
+      "title": "Phoenix Eye",
+      "category": "Indie Game",
+      "status": "In Development",
+      "description": "Weird funny game I make with full AI.",
+      "cover": "",
+      "href": "projects/phoenix-eye.html",
+      "trailer": "",
+      "download": ""
+    },
+    {
+      "id": "anime-fantasy-tech-war-film",
+      "title": "Anime Fantasy-Tech War Film",
+      "category": "AI Animated Film",
+      "status": "In Development",
+      "description": "An anime-inspired fantasy-tech film combining original storytelling, fictional nations, magic, advanced technology, and AI-assisted cinematic production. This story leads into Phoenix Eye.",
+      "cover": "",
+      "href": "projects/anime-fantasy-tech-war-film.html",
+      "trailer": "",
+      "download": ""
+    }
+  ],
+  "characters": [
+    {
+      "name": "Sivilia",
+      "group": "Agent"
+    },
+    {
+      "name": "Karen",
+      "group": "Agent"
+    },
+    {
+      "name": "Cecilia",
+      "group": "Agent"
+    },
+    {
+      "name": "Malvor",
+      "group": "Vanguard"
+    },
+    {
+      "name": "Henry Ravenscroft",
+      "group": "Vanguard"
+    },
+    {
+      "name": "Ethan Ashford",
+      "group": "Vanguard"
+    }
+  ],
+  "devlog": [],
+  "gallery": [
+    {
+      "src": "assets/images/phoenix-eye-logo.png",
+      "title": "Phoenix Eye",
+      "alt": "Official Phoenix Eye game emblem logo",
+      "type": "image",
+      "category": "Phoenix Eye"
+    }
+  ],
+  "downloads": {
+    "phoenixEye": {
+      "browserUrl": "",
+      "version": "",
+      "releaseDate": "",
+      "platforms": [],
+      "fileSize": "",
+      "url": "",
+      "changelog": [],
+      "installationInstructions": []
+    }
+  },
+  "phoenixCharacters": {
+    "agents": [
+      {
+        "name": "Sivilia"
+      },
+      {
+        "name": "Karen"
+      },
+      {
+        "name": "Cecilia"
+      }
+    ],
+    "vanguards": [
+      {
+        "name": "Malvor"
+      },
+      {
+        "name": "Henry Ravenscroft"
+      },
+      {
+        "name": "Ravian"
+      }
+    ]
+  }
+}
